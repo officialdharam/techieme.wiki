@@ -1,5 +1,3 @@
-#Contribution Guidelines
-
 We are happy to invite contributions! its fairly easy and appreciated. However, we will like you to understand the situations in which you can contribute
 
 * You know an efficient solution to one of the problems
