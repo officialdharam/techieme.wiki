@@ -3,6 +3,8 @@
 Welcome to the TechieMe Wiki!
 
 #Introduction
-TechieMe is a consistent effort to improve programming, both theoretically and practically. I am
+TechieMe is a consistent effort to improve programming, both theoretically and practically. This is accompanied by a blog [Techie Me](http://techieme.in). The solutions to all the problems mentioned on the blog is present here. 
+
+
 
 
