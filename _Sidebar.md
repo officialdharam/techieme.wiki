@@ -1,3 +1,2 @@
-[TechieMe](http://techieme.in)
-
-[Facebook](https://www.facebook.com/TeachMeTechieMe/)
+[TechieMe blog](http://techieme.in)
+[Facebook page](https://www.facebook.com/TeachMeTechieMe/)
